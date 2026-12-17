@@ -1,0 +1,43 @@
+{
+    "standardUser": {
+        "userName": "standard_user",
+        "password": "secret_sauce"
+    },
+
+    "lockedOutUser": {
+        "userName": "locked_out_user",
+        "password": "secret_sauce"
+    },
+
+    "problemUser": {
+        "userName": "problem_user",
+        "password": "secret_sauce"
+    },
+
+    "performanceGlitchUser": {
+        "userName": "performance_glitch_user",
+        "password": "secret_sauce"
+    },
+
+    "errorUser": {
+        "userName": "error_user",
+        "password": "secret_sauce"
+    },
+
+    "invalidPasswordUser": {
+        "userName": "standard_user",
+        "password": "invalid_password"
+    },
+    "visualUser": {
+        "userName": "visual_user",
+        "password": "secret_sauce"
+    },
+    "emptyUsernameUser": {
+        "userName": "",
+        "password": "secret_sauce"
+    },
+    "emptyPasswordUser": {
+        "userName": "standard_user",
+        "password": ""
+    }
+}
